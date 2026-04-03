@@ -26,7 +26,7 @@ const RESOURCES = {"assets/AssetManifest.bin": "5dbcaa50fd52e7bfc61ae079739db3ae
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "favicon.png": "9d81dc57394319bbae9ce652b5d5b8b4",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
-"flutter_bootstrap.js": "ba2f576acda984caec5802dda6142493",
+"flutter_bootstrap.js": "bedaf0dcd0262749f7430901f0181ccc",
 "icons/Icon-192.png": "3a831779999d74b4f3830905a292e3a3",
 "icons/Icon-512.png": "e0ac0d72e27c42709ac8a6a034a5be0e",
 "icons/Icon-maskable-192.png": "3a831779999d74b4f3830905a292e3a3",
